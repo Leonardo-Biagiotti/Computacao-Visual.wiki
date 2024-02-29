@@ -32,8 +32,8 @@
 
 <h2 align="center">Sumário</h2>
 <ul>
-  <li> <a href="URL">Atividade: Semana 1</a>
-  <li> <a href="URL">Atividade: Semana 2</a>
+  <li> <a href="https://github.com/Leonardo-Biagiotti/Computacao-Visual/wiki/Atividade:-Semana-1">Atividade: Semana 1</a>
+  <li> <a href="https://github.com/Leonardo-Biagiotti/Computacao-Visual/wiki/Atividade:-Semana-2">Atividade: Semana 2</a>
 </ul>
 
 </body>
