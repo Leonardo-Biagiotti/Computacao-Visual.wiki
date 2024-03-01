@@ -9,21 +9,25 @@
     <tr>
         <th>Nome</th>
         <th>TIA</th>
+        <th>RA</th>
         <th>Email</th>
     </tr>
     <tr>
         <td>Leonardo Biagiotti Beloti</td>
         <td>32160062</td>
+        <td>10390339</td>
         <td>lb.beloti@gmail.com</td>
     <tr>
     <tr>
         <td>Lucas Iudi Corregliano Gallinari</td>
         <td>32138628</td>
+        <td>10389472</td>
         <td>32138628@mackenzista.com.br</td>
     <tr>
     <tr>
         <td>Yiou Wu</td>
         <td>32123213</td>
+        <td>place</td>
         <td>32123213@mackenzista.com.br</td>
     </tr>
 </table>
