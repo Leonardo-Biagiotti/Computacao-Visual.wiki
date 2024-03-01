@@ -51,4 +51,16 @@ João Victor Boechat Gomide e Arnaldo de Albuquerque Araújo, Efeitos visuais, u
 
 ## Visão Computacional
 
+Visão Computacional é capacidade do computador de analisar e reconhecer elementos de uma imagem utilizando uma inteligência artificial, é usado para detectar os padrões e ou objetos de uma imagem com o intuito principal de contar objetos ou categoriza-los.
+
+É usada comercialmente para detectar o comportamento de clientes, contagem de pessoas, detecção de comportamentos suspeitos, análise de produtividade, inspeção visual de equipamentos, controle de qualidade, entre outros. Na área médica pode ser utilizada para detectar anomalias no corpo do paciente, como câncer e tumores, ou classificar as células inspecionadas.
+
+Um dos usos mais promissores dessa tecnologia é a detecção de células cancerígenas em estado inicial, com o intuito de iniciar o tratamento da maneira mais rápida possível para tentar impedir que o câncer se espalhe. A visão computacional, neste cenário, analisa e procura por anormalidades em fotos de células tiradas através de um microscópio, então ele compara todas as células da imagem com um banco de dados que ele possui de células saudáveis. Como o câncer é causado por alterações do material genético, uma célula cancerígena vai possuir elementos estranhos que o computador poderá detectar e categorizar, para saber se existe indício de câncer em uma pessoa.
+
+Como foi visto a visão computacional se utiliza de técnicas de inteligência artificial para detectar padrões e gerar resultados baseados nele, seja para descobrir padrões do comportamento  de um coletivo de indivíduos para futura análise ou para detectar anomalias nas células para tentar ajudar no tratamento de câncer.
+
 ### Referências Bibliográficas
+
+https://blog.dsacademy.com.br/25-aplicacoes-comerciais-de-visao_computacional/
+
+https://lapix.ufsc.br/pesquisas/citometria/#:~:text=Outra%20vantagem%20%C3%A9%20que%20esse,sistema%20computacional%20desenvolvido%20para%20isso
