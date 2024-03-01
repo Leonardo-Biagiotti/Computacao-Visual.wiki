@@ -36,8 +36,10 @@
 
 <h2 align="center">Sumário</h2>
 <ul>
-  <li> <a href="https://github.com/Leonardo-Biagiotti/Computacao-Visual/wiki/Atividade:-Semana-1">Atividade: Semana 1</a>
-  <li> <a href="https://github.com/Leonardo-Biagiotti/Computacao-Visual/wiki/Atividade:-Semana-2">Atividade: Semana 2</a>
+  <li> <a href="https://github.com/Leonardo-Biagiotti/Computacao-Visual/wiki/Atividade:-Semana-1-(O-que-%C3%A9-Computa%C3%A7%C3%A3o-Visual%3F)">Atividade: Semana 1 (O que é Computação Visual?)
+</a>
+  <li> <a href="https://github.com/Leonardo-Biagiotti/Computacao-Visual/wiki/Atividade:-Semana-2-(Aplica%C3%A7%C3%B5es-de-Computa%C3%A7%C3%A3o-Visual)">Atividade: Semana 2 (Aplicações de Computação Visual)
+</a>
 </ul>
 
 </body>
