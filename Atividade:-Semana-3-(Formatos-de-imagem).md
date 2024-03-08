@@ -31,4 +31,16 @@ O conteúdo de um arquivo PNG é organizado em várias seções, cada uma com um
 
 Escolhemos o formato PNG por ser eficiente em termos de compressão e suportar uma variedade de tipos de imagens. A estrutura modular dos chunks permite uma flexibilidade significativa na representação de dados, tornando o PNG adequado para uma ampla gama de aplicações.
 
+### Referências Bibliográficas
+
+https://www.adobe.com/br/creativecloud/file-types/image/raster/png-file.html
+
+https://www.avellareduarte.com.br/conteudo/publicacao-de-imagens-online/forma
+
+https://www.w3.org/TR/REC-png-multi.html
+
+https://olhardigital.com.br/2017/06/08/dicas-e-tutoriais/jpg-png-gif-e-bmp-quais-as-diferencas-entre-os-principais-formatos-de-imagens/
+
+https://www.eduardo-monica.com/new-blog/o-que-png
+
 
