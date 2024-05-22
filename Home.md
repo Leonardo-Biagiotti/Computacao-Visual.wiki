@@ -41,6 +41,7 @@
   <li> <a href="https://github.com/Leonardo-Biagiotti/Computacao-Visual/wiki/Atividade:-Semana-2-(Aplica%C3%A7%C3%B5es-de-Computa%C3%A7%C3%A3o-Visual)">Atividade: Semana 2 (Aplicações de Computação Visual)
   <li> <a href="https://github.com/Leonardo-Biagiotti/Computacao-Visual/wiki/Atividade:-Semana-3-(Formatos-de-imagem)">Atividade: Semana 3 (Formatos de imagem)
   <li> <a href="https://github.com/Leonardo-Biagiotti/Computacao-Visual/wiki/Atividade:-Semana-8-(APIs-gr%C3%A1ficas)">Atividade: Semana 8 (APIs gráficas)
+  <li> <a href="https://github.com/Leonardo-Biagiotti/Computacao-Visual/wiki/Atividade:-Semana-10-(NPR)">Atividade: Semana 10 (NPR)
 
 
 </a>
